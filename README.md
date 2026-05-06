@@ -69,24 +69,45 @@ random.randint() y random.choice(): Para dar variedad a los efectos y nombres de
 Este proyecto fue posible gracias a la colaboración y el trabajo en equipo de este grupo de talentosas magas:
 
 *   ✨ **[Fabiola Hernández Lorenzo]** - "Experta en Pociones de Código" encuentrala en : 
-email:fabihernandez96@gmail.com 
-Git Hub fabihrndz
- https://www.linkedin.com/in/fabiola-hernández-lorenzo-6b7554162?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+📧 Email: fabihernandez96@gmail.com 
+
+🐙 GitHub: fabihrndz
+
+💼 LinkedIn : //www.linkedin.com/in/fabiola-hernández-lorenzo-6b7554162?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 *   ✨ **[Laura Mulero Sequera]** - "Experta en Pociones de Código" encuentrala en : 
- email: sequeralaura@gmail.com 
- Git laura-23-code 
- LinkedIn www.linkedin.com/in/lauramulero
+
+📧 Email: sequeralaura@gmail.com 
+
+🐙 GitHub: laura-23-code 
+
+💼  LinkedIn www.linkedin.com/in/lauramulero
 
 *   ✨ **[Valeria Angélica Mora Salcedo]** - "Especialista en Encantamientos" encuentrala en : 
-Email: valeangie.mora@gmail.com
-Git hub: valeangie 
-LinkedIn: https://www.linkedin.com/in/valeriamoras?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
+📧 Email:valeangie.mora@gmail.com
+
+🐙 GitHub : valeangie 
+
+💼 LinkedIn :  https://www.linkedin.com/in/valeriamoras?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
+
+*   ✨ **[Janira Sánchez Latorre  ]** - "Especialista en Encantamientos" encuentrala en : 
+
+📧 Email:janira9345@gmail.com 
+
+🐙 GitHub : janirasl
+
+💼 LinkedIn :  linkedin.com/in/janira-sanchez-latorre-/ 
 
 *   ✨ **[Sara Guzman Lopez]** - "Maestra de Lógica de Duelos" encuentrala en:
-Email: saraguzmanlopez@gmail.com
-Git hub:saraguzmanlopez-ops
-LinkedIn : https://www.linkedin.com/in/sara-guzman-lopez/
+
+📧 Email: saraguzmanlopez@gmail.com
+
+🐙 GitHub: saraguzmanlopez-ops
+
+💼 LinkedIn:https://www.linkedin.com/in/sara-guzman-lopez/
 ---
 
 ### 🤝 Contribuciones
